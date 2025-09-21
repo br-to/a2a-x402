@@ -15,3 +15,8 @@ __pycache__/
 
 # Claude Code files
 claude.md
+
+# Node/TypeScript artifacts
+node_modules/
+dist/
+*.tsbuildinfo
